@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Junior. 👋
 
-<!--
-**JuniorChai/JuniorChai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Data Analyst from Thailand.
+## Skills
 
-Here are some ideas to get you started:
+### Programming
+- Python
+- SQL
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Data Analysis
+- Pandas
+- NumPy
+
+### Visualization
+- Power BI
+- Matplotlib
+- Seaborn
+
+### Tools
+- Excel
+- Git
+- GitHub
